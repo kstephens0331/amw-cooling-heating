@@ -4,7 +4,7 @@
   "profileUrl": "https://www.google.com/maps?cid=14977632959753518383&hl=en",
   "averageRating": 5,
   "totalReviews": 89,
-  "scrapedAt": "2026-12-01T14:01:05.944Z",
+  "scrapedAt": "2026-12-02T14:01:14.360Z",
   "note": "Live aggregate and reviews pulled directly from AMW's Google Maps listing via scripts/scrape-google-reviews.js. Reviews are verbatim from Google (author names and text unchanged); reviews where the customer left only a star rating with no written text are omitted here. Re-run the scraper to refresh.",
   "reviews": [
     {
@@ -20,10 +20,10 @@
       "text": "Awesome company, awesome service. I was having issues with my dryer and knew it was airflow but the vents were not reachable by me. They kept me informed, showed up and did a great job. They educated me on what was going on and fixed it! Reasonable prices and I will use them going forward for all my HVAC needs."
     },
     {
-      "name": "Marlowe Wicks",
+      "name": "Jacek Migut",
       "rating": 5,
-      "date": "Edited 2 weeks ago",
-      "text": "Josh performed maintenance on our AC and Heating systems. He explained how the systems worked. His inspection identified opportunities for improvement to improve the distribution of air through the house. We decided to enter a maintenance …"
+      "date": "6 days ago",
+      "text": "Josh was prompt and precise. The seasonal maintenance program cost is well worth it considering the time and attention that AMW Cooling & Heating is providing. You are in good hands with this company. Jack"
     },
     {
       "name": "Laura Carrillo",
