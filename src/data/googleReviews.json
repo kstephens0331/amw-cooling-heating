@@ -4,7 +4,7 @@
   "profileUrl": "https://www.google.com/maps?cid=14977632959753518383&hl=en",
   "averageRating": 5,
   "totalReviews": 89,
-  "scrapedAt": "2026-12-02T14:01:14.360Z",
+  "scrapedAt": "2026-12-03T14:00:55.401Z",
   "note": "Live aggregate and reviews pulled directly from AMW's Google Maps listing via scripts/scrape-google-reviews.js. Reviews are verbatim from Google (author names and text unchanged); reviews where the customer left only a star rating with no written text are omitted here. Re-run the scraper to refresh.",
   "reviews": [
     {
@@ -22,20 +22,20 @@
     {
       "name": "Jacek Migut",
       "rating": 5,
-      "date": "6 days ago",
+      "date": "a week ago",
       "text": "Josh was prompt and precise. The seasonal maintenance program cost is well worth it considering the time and attention that AMW Cooling & Heating is providing. You are in good hands with this company. Jack"
+    },
+    {
+      "name": "Roger FONTAINE",
+      "rating": 5,
+      "date": "5 days ago",
+      "text": "Bought 3 systems and they were installed in one day. Service and workmanship was above and beyond our expectations."
     },
     {
       "name": "Laura Carrillo",
       "rating": 5,
       "date": "4 months ago",
       "text": "As we searched, we ended finding out that AMW Cooling and Heating, LLC was rated #2 on the top 10 list per CHAT GPT based on ratings. At this point we were without AC for a day already and just went out on a limb. Fortunately for us, we …"
-    },
-    {
-      "name": "Kimberly Greenup",
-      "rating": 5,
-      "date": "4 months ago",
-      "text": "Josh was amazing! I had an emergency with my A/C and he came right out. He was extremely professional and knowledgeable. I highly recommend AMW Cooling and Heating! I will definitely be signing up for the maintenance program. Love that this is a Veteran owned company. Thank you Josh!!"
     }
   ]
 }
