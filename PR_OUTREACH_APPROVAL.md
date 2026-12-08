@@ -121,7 +121,7 @@ This is the information publications will use. Please confirm accuracy:
    ------------------- ------------------------------------------------------------------
    Business Name       AMW Cooling & Heating LLC
    Owner               [Josh/Anjelica — confirm how you want names listed]
-   Address             2346 Strong Horse Dr, Conroe, TX 77301
+   Address             Conroe, TX (service area business: never list a street address or ZIP)
    Phone               (936) 331-1339
    Website             https://amwairconditioning.com
    Founded             2024

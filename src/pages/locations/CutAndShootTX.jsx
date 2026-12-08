@@ -81,8 +81,8 @@ const CutAndShootTX = () => {
             <p className="text-gray-700 mb-6 leading-relaxed text-base md:text-lg">
               AMW Cooling & Heating serves Cut and Shoot, the small rural city in eastern
               Montgomery County that sits about 6 miles east of Conroe along State Highway 105.
-              We are a veteran-owned HVAC company based just up the road in Conroe at 2346 Strong
-              Horse Dr, so a service call out to Cut and Shoot is a short run east on SH 105 rather
+              We are a veteran-owned HVAC company based just up the road in
+              Conroe, so a service call out to Cut and Shoot is a short run east on SH 105 rather
               than a trip across the metro. That keeps our response times quick through the long,
               humid Southeast Texas cooling season and the cold snaps that still push through each
               winter.

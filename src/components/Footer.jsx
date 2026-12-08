@@ -11,8 +11,7 @@ const Footer = () => {
         {/* Column 1: Company Info */}
         <div className="col-span-2 md:col-span-1">
           <h4 className="font-bold text-lg mb-2">AMW Cooling & Heating LLC</h4>
-          <p className="text-sm">2346 Strong Horse Dr</p>
-          <p className="text-sm">Conroe, TX 77301</p>
+          <p className="text-sm">Conroe, TX</p>
           <p className="text-sm whitespace-nowrap">
             Phone:{' '}
             <a

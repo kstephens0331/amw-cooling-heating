@@ -240,7 +240,7 @@ const ConroeTX = () => {
               WHY CONROE RESIDENTS CHOOSE AMW
             </h3>
             <p className="text-gray-700 mb-6 leading-relaxed text-base md:text-lg text-center max-w-3xl mx-auto">
-              Our shop sits at 2346 Strong Horse Dr, right here in Conroe, which makes this
+              We are based right here in Conroe, which makes this
               city different from every other town on our map: it is not just a place we
               cover, it is the place we work out of. That means the technician headed to
               your address already knows the shortcut to River Plantation, already knows the
@@ -348,7 +348,7 @@ const ConroeTX = () => {
                 Your Neighbors Down the Street, Not Across the County
               </h2>
               <p className="text-lg text-blue-200 max-w-xl mx-auto mb-8">
-                Our shop sits right on Strong Horse Dr, so a call from a Conroe address
+                We are based right here in Conroe, so a call from a Conroe address
                 rarely means a long wait behind other jobs. Dial (936) 331-1339 and there
                 is a good chance you will be talking to the same technician who ends up in
                 your driveway, not a scheduler working three towns away.

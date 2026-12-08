@@ -248,7 +248,7 @@ export default function TermsOfService() {
               </p>
               <ul className="text-base md:text-lg text-gray-700 space-y-1">
                 <li><strong>AMW Cooling & Heating LLC</strong></li>
-                <li>2346 Strong Horse Dr, Conroe, TX 77301</li>
+                <li>Conroe, TX</li>
                 <li>Phone: <a href="tel:+19363311339" onClick={() => trackPhoneClick('terms_of_service_page')} className="text-blue-600 hover:text-blue-800 transition">(936) 331-1339</a></li>
                 <li>Email: <a href="mailto:admin@amwairconditioning.com" className="text-blue-600 hover:text-blue-800 transition">admin@amwairconditioning.com</a></li>
                 <li>License #: TACLB133920E</li>

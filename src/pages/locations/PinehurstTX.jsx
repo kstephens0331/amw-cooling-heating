@@ -73,7 +73,7 @@ const PinehurstTX = () => {
               AMW Cooling &amp; Heating serves Pinehurst, a census-designated community in southwestern
               Montgomery County that is governed by County Precinct 2 and sits inside the greater north
               Houston metro. We are a veteran-owned HVAC company based just up the road in
-              Conroe at 2346 Strong Horse Dr, and we keep Pinehurst homes comfortable through the long,
+              Conroe, and we keep Pinehurst homes comfortable through the long,
               humid cooling season and the cold snaps that still push through Southeast Texas each winter.
             </p>
             <p className="text-gray-700 mb-6 leading-relaxed text-base md:text-lg">

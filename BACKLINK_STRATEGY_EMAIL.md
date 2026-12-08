@@ -321,7 +321,7 @@ You're already on Angi! Here are other paid options to consider:
 **This is CRITICAL for SEO - Google checks consistency:**
 
 - **Business Name:** AMW Cooling & Heating LLC
-- **Address:** 2346 Strong Horse Dr, Conroe, TX 77301
+- **Address:** Conroe, TX (service area business: never list a street address or ZIP)
 - **Phone:** (936) 331-1339
 - **Website:** https://www.amwairconditioning.com
 

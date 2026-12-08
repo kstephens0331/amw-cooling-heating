@@ -99,7 +99,7 @@ export default function Contact() {
                 rel="noopener noreferrer"
                 className="block text-blue-600 hover:text-blue-700 font-semibold mb-1 transition"
               >
-                2346 Strong Horse Dr, Conroe, TX 77301
+                Conroe, TX
               </a>
               <span className="text-blue-900 font-semibold">Montgomery County, TX</span>
             </div>

@@ -100,10 +100,8 @@ export const LocalBusinessSchema = () => {
         ],
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "2346 Strong Horse Dr",
           "addressLocality": "Conroe",
           "addressRegion": "TX",
-          "postalCode": "77301",
           "addressCountry": "US"
         },
         "sameAs": [
@@ -144,16 +142,14 @@ export const LocalBusinessSchema = () => {
         "founder": { "@id": FOUNDER_ID },
         "address": {
           "@type": "PostalAddress",
-          "streetAddress": "2346 Strong Horse Dr",
           "addressLocality": "Conroe",
           "addressRegion": "TX",
-          "postalCode": "77301",
           "addressCountry": "US"
         },
         "geo": {
           "@type": "GeoCoordinates",
-          "latitude": 30.3484,
-          "longitude": -95.4781
+          "latitude": 30.3119,
+          "longitude": -95.4560
         },
         "openingHoursSpecification": [
           {
