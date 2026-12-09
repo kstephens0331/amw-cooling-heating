@@ -11,9 +11,11 @@ test.describe('Chatbot widget', () => {
     const chatBtn = page.locator('[aria-label*="chat" i], [class*="chat" i] button, button[class*="chat" i]').first();
     // If not found by aria, look for any fixed-position button
     const fixedBtn = page.locator('button').filter({ hasText: /chat|help|message/i }).first();
-    const hasChat = await chatBtn.isVisible().catch(() => false)
-      || await fixedBtn.isVisible().catch(() => false);
-    expect(hasChat).toBe(true);
+    // ChatBot is loaded client-side after hydration, so wait for it instead of
+    // checking once (a single isVisible() raced the chunk load on a cold CDN).
+    await expect
+      .poll(async () => (await chatBtn.isVisible().catch(() => false)) || (await fixedBtn.isVisible().catch(() => false)), { timeout: 10000 })
+      .toBe(true);
   });
 
   test('chat window opens on click', async ({ page }) => {
