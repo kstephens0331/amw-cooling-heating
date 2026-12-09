@@ -7,6 +7,7 @@ import MapSection from '../../components/MapSectionWrapper';
 import Footer from '../../components/Footer';
 import FaqAccordion from '../../components/FaqAccordion';
 import { trackPhoneClick } from '../../utils/analytics';
+import ReviewBadge from '../../components/ReviewBadge';
 
 const serviceFaqs = [
   { question: "How often should I service my HVAC system in Texas?", answer: "In Texas, we recommend servicing your HVAC system twice a year—once in spring before cooling season and once in fall before heating season. The extreme Texas heat puts extra strain on AC systems, making regular maintenance essential for peak performance and longevity." },
@@ -74,6 +75,7 @@ const HVACMaintenance = () => {
                 View Maintenance Plans
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

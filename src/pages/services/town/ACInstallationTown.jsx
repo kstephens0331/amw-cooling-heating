@@ -8,6 +8,7 @@ import Footer from '../../../components/Footer';
 import FaqAccordion from '../../../components/FaqAccordion';
 import { SERVICE_TOWNS } from '../../../data/serviceTowns';
 import { trackPhoneClick } from '../../../utils/analytics';
+import ReviewBadge from '../../../components/ReviewBadge';
 
 // Per-town install specifics not already covered by SERVICE_TOWNS' longer-form
 // fields. Kept short and grounded in the same facts (housing stock, named
@@ -189,6 +190,7 @@ const ACInstallationTown = ({ townKey }) => {
                 Get a Free Estimate
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

@@ -7,6 +7,7 @@ import MapSection from '../../components/MapSectionWrapper';
 import Footer from '../../components/Footer';
 import FaqAccordion from '../../components/FaqAccordion';
 import { trackPhoneClick } from '../../utils/analytics';
+import ReviewBadge from '../../components/ReviewBadge';
 
 const serviceFaqs = [
   { question: "What indoor air quality products do you install?", answer: "We install a full range of IAQ products including whole-home air purifiers, UV germicidal lights, HEPA filtration systems, whole-home dehumidifiers and humidifiers, fresh air ventilation systems, and advanced air filtration media. We'll recommend the best solution based on your home's specific needs." },
@@ -74,6 +75,7 @@ const IndoorAirQuality = () => {
                 Get a Quote
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

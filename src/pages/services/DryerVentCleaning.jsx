@@ -7,6 +7,7 @@ import MapSection from '../../components/MapSectionWrapper';
 import Footer from '../../components/Footer';
 import FaqAccordion from '../../components/FaqAccordion';
 import { trackPhoneClick } from '../../utils/analytics';
+import ReviewBadge from '../../components/ReviewBadge';
 
 const serviceFaqs = [
   { question: "How often should I clean my dryer vent?", answer: "The U.S. Fire Administration recommends cleaning your dryer vent at least once a year. If you have a large family, do frequent laundry loads, or notice your dryer taking longer to dry clothes, you may need cleaning every 6 months. Annual cleaning prevents lint buildup that causes house fires." },
@@ -73,6 +74,7 @@ const DryerVentCleaning = () => {
                 Schedule Service
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

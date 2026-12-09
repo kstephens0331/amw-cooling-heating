@@ -1,4 +1,4 @@
-import React from 'react';
+import React, { useState } from 'react';
 import Link from 'next/link';
 import { FaPhone, FaCalendarCheck, FaEnvelope, FaMapMarkerAlt, FaShieldAlt } from 'react-icons/fa';
 const logo = '/assets/images/amwlogo.png';
@@ -6,9 +6,33 @@ import ManufacturerCarousel from '../components/ManufacturerCarousel';
 import MapSection from '../components/MapSectionWrapper';
 import Footer from '../components/Footer';
 import BookingWidget from '../components/BookingWidget';
-import { trackPhoneClick } from '../utils/analytics';
+import { trackPhoneClick, trackLead } from '../utils/analytics';
+import ReviewBadge from '../components/ReviewBadge';
 
 export default function Contact() {
+  // Sent in the background (no jump to formspree.io), so the visitor stays on the
+  // site and a sent form can be counted as a lead. Without JavaScript the form
+  // still posts to Formspree the old way.
+  const [formStatus, setFormStatus] = useState('idle'); // idle | sending | sent | error
+
+  const handleSubmit = async (e) => {
+    e.preventDefault();
+    const form = e.currentTarget;
+    setFormStatus('sending');
+    try {
+      const res = await fetch(form.action, {
+        method: 'POST',
+        body: new FormData(form),
+        headers: { Accept: 'application/json' },
+      });
+      if (!res.ok) throw new Error(`Formspree ${res.status}`);
+      form.reset();
+      setFormStatus('sent');
+      trackLead('contact_form');
+    } catch (err) {
+      setFormStatus('error');
+    }
+  };
 
   return (
     <main className="bg-white text-gray-800 font-sans min-h-screen">
@@ -45,6 +69,7 @@ export default function Contact() {
               Email Us
             </a>
           </div>
+          <ReviewBadge />
         </div>
       </section>
 
@@ -118,11 +143,25 @@ export default function Contact() {
 
           <div className="flex flex-col md:flex-row gap-8">
             {/* Contact Form */}
+            {formStatus === 'sent' ? (
+              <div className="flex-1 bg-white p-8 rounded-xl shadow-lg border-t-4 border-green-500 text-center flex flex-col justify-center" role="status" data-testid="contact-form-sent">
+                <h3 className="text-2xl font-bold text-blue-900 mb-3">Thanks, your message was sent.</h3>
+                <p className="text-gray-700 mb-4">We will get back to you as soon as possible.</p>
+                <p className="text-gray-700">
+                  Need help right away? Call{' '}
+                  <a href="tel:+19363311339" onClick={() => trackPhoneClick('contact_form_sent')} className="text-red-500 font-bold whitespace-nowrap">(936) 331-1339</a>.
+                </p>
+              </div>
+            ) : (
             <form
               action="https://formspree.io/f/mqabprnq"
               method="POST"
+              onSubmit={handleSubmit}
               className="flex-1 bg-white p-8 rounded-xl shadow-lg border-t-4 border-red-500"
             >
+              {/* Spam trap: hidden from people, bots fill it in and Formspree drops the message */}
+              <input type="text" name="_gotcha" tabIndex="-1" autoComplete="off" aria-hidden="true" style={{ display: 'none' }} />
+
               <div className="mb-5">
                 <label htmlFor="contact-name" className="block text-base font-bold text-blue-900 mb-2">Full Name</label>
                 <input id="contact-name" name="name" type="text" autoComplete="name" className="w-full border-2 border-gray-200 rounded-lg px-4 py-3 text-base focus:border-blue-500 focus:outline-none transition" required />
@@ -143,13 +182,22 @@ export default function Contact() {
                 <textarea id="contact-message" name="message" rows="5" className="w-full border-2 border-gray-200 rounded-lg px-4 py-3 text-base focus:border-blue-500 focus:outline-none transition" required></textarea>
               </div>
 
+              {formStatus === 'error' && (
+                <p className="mb-4 text-red-600 font-medium" role="alert">
+                  Sorry, your message didn't go through. Please try again or call{' '}
+                  <a href="tel:+19363311339" onClick={() => trackPhoneClick('contact_form_error')} className="font-bold underline whitespace-nowrap">(936) 331-1339</a>.
+                </p>
+              )}
+
               <button
                 type="submit"
-                className="w-full bg-red-500 text-white px-6 py-4 rounded-lg hover:bg-red-600 transition text-lg font-bold"
+                disabled={formStatus === 'sending'}
+                className="w-full bg-red-500 text-white px-6 py-4 rounded-lg hover:bg-red-600 transition text-lg font-bold disabled:opacity-60"
               >
-                Send Message
+                {formStatus === 'sending' ? 'Sending...' : 'Send Message'}
               </button>
             </form>
+            )}
 
             {/* Business Contact Info */}
             <div className="flex-1 bg-white p-8 rounded-xl shadow-lg border-t-4 border-blue-600">

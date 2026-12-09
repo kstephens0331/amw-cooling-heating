@@ -9,6 +9,7 @@ import AreasWeServe from '../../components/AreasWeServe';
 import FaqAccordion from '../../components/FaqAccordion';
 import { SERVICE_TOWNS, SERVICE_TOWN_ORDER } from '../../data/serviceTowns';
 import { trackPhoneClick } from '../../utils/analytics';
+import ReviewBadge from '../../components/ReviewBadge';
 
 // General, procedural FAQ set for this county-wide hub page. These cover what's
 // involved in an installation, timelines, warranty, and financing at a level
@@ -81,6 +82,7 @@ const ACInstallation = () => {
                 Get Free Estimate
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

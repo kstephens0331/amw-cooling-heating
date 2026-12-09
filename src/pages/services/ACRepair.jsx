@@ -8,6 +8,7 @@ import Footer from '../../components/Footer';
 import AreasWeServe from '../../components/AreasWeServe';
 import FaqAccordion from '../../components/FaqAccordion';
 import { trackPhoneClick } from '../../utils/analytics';
+import ReviewBadge from '../../components/ReviewBadge';
 
 const serviceFaqs = [
   { question: "What's involved in a professional AC repair visit?", answer: "Every repair visit starts with a full diagnostic to find the actual cause, not just the symptom. We check refrigerant levels, electrical components, airflow, and the condensate drain, then walk you through what we found and give you upfront pricing before any work begins. Once you approve the repair, we complete the fix and test the system to confirm it is cooling properly before we leave." },
@@ -77,6 +78,7 @@ const ACRepair = () => {
                 Schedule Service
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

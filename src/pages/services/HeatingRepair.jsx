@@ -8,6 +8,7 @@ import Footer from '../../components/Footer';
 import AreasWeServe from '../../components/AreasWeServe';
 import FaqAccordion from '../../components/FaqAccordion';
 import { trackPhoneClick } from '../../utils/analytics';
+import ReviewBadge from '../../components/ReviewBadge';
 
 const serviceFaqs = [
   { question: "How much does heating repair typically cost?", answer: "Heating repairs typically range from $150 to $500 for common issues like igniter replacement, thermocouple repair, or blower motor fixes. More involved repairs, such as a cracked heat exchanger, can cost more. We always provide a clear, upfront estimate before starting work, no matter which of our towns the call comes from." },
@@ -77,6 +78,7 @@ const HeatingRepair = () => {
                 Schedule Service
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

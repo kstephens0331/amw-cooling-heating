@@ -2,7 +2,7 @@ import React, { useEffect, useMemo, useState } from 'react';
 import { FaCalendarCheck, FaCheckCircle, FaChevronLeft, FaChevronRight, FaClock } from 'react-icons/fa';
 import { SUPABASE_URL, SUPABASE_ANON_KEY, supabaseHeaders, parsePostgrestError } from '../lib/supabaseBooking';
 import { sendBookingConfirmationEmails } from '../lib/bookingEmail';
-import { trackPhoneClick } from '../utils/analytics';
+import { trackPhoneClick, trackLead } from '../utils/analytics';
 
 function formatDateKey(date) {
   const y = date.getFullYear();
@@ -150,6 +150,7 @@ export default function BookingWidget() {
         cancelToken: result.cancel_token,
       });
       setStep('confirmed');
+      trackLead('online_booking');
 
       // Best-effort: the booking is already saved, so a failed email
       // shouldn't block the confirmation screen the customer sees.

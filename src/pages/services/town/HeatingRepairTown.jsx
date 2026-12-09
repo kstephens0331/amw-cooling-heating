@@ -8,6 +8,7 @@ import Footer from '../../../components/Footer';
 import FaqAccordion from '../../../components/FaqAccordion';
 import { SERVICE_TOWNS } from '../../../data/serviceTowns';
 import { trackPhoneClick } from '../../../utils/analytics';
+import ReviewBadge from '../../../components/ReviewBadge';
 
 // Every town is assigned a heating "profile" based on what its real
 // SERVICE_TOWNS fields (heatingAngle/housing/climate) actually describe, so
@@ -191,6 +192,7 @@ const HeatingRepairTown = ({ townKey }) => {
                 Schedule Service
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

@@ -61,7 +61,7 @@ export default function PrivacyPolicy() {
         {/* Content */}
         <section className="py-12 md:py-16">
           <div className="max-w-4xl mx-auto px-4">
-            <p className="text-sm text-gray-500 mb-8">Last updated: April 17, 2026</p>
+            <p className="text-sm text-gray-500 mb-8">Last updated: December 9, 2026</p>
 
             {/* Information We Collect */}
             <div className="mb-10">
@@ -130,7 +130,7 @@ export default function PrivacyPolicy() {
                 Cookies and Tracking
               </h2>
               <p className="text-base md:text-lg text-gray-700 leading-relaxed">
-                Our website operates in a cookieless analytics mode. We do not use tracking cookies for advertising or marketing. Essential cookies may be used by third-party services embedded on our site, such as our chatbot or financing application portals. These cookies are governed by the respective third-party privacy policies.
+                Our website operates in a cookieless analytics mode. The one exception is Google Ads: when you visit after clicking one of our ads on Google, Google may set a cookie that lets us see whether that visit led to a phone call, a message, or a booking. This tells us which ads are worth paying for. It is not used to show you ads elsewhere, and we do not receive your name or contact details from it. You can manage Google ad settings at myadcenter.google.com. Essential cookies may be used by third-party services embedded on our site, such as our chatbot or financing application portals. These cookies are governed by the respective third-party privacy policies.
               </p>
             </div>
 
@@ -148,6 +148,7 @@ export default function PrivacyPolicy() {
                 <li><strong>Synchrony and FTL Finance:</strong> Financing application portals</li>
                 <li><strong>EmailJS:</strong> Appointment confirmation and notification emails</li>
                 <li><strong>Google Analytics:</strong> Website usage analytics (cookieless mode)</li>
+                <li><strong>Google Ads:</strong> Measuring which of our ads lead to calls, messages, and bookings</li>
                 <li><strong>Google Maps:</strong> Location and directions</li>
                 <li><strong>Ahrefs:</strong> Website performance monitoring</li>
               </ul>

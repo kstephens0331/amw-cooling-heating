@@ -8,6 +8,7 @@ import Footer from '../../../components/Footer';
 import FaqAccordion from '../../../components/FaqAccordion';
 import { SERVICE_TOWNS } from '../../../data/serviceTowns';
 import { trackPhoneClick } from '../../../utils/analytics';
+import ReviewBadge from '../../../components/ReviewBadge';
 
 // AC-repair-specific local framing, grounded in the same real per-town facts
 // stored in SERVICE_TOWNS (geography, neighborhoods, housing stock). These
@@ -222,6 +223,7 @@ const ACRepairTown = ({ townKey }) => {
                 Schedule Service
               </Link>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 

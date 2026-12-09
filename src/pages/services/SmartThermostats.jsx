@@ -7,6 +7,7 @@ import MapSection from '../../components/MapSectionWrapper';
 import Footer from '../../components/Footer';
 import FaqAccordion from '../../components/FaqAccordion';
 import { trackPhoneClick } from '../../utils/analytics';
+import ReviewBadge from '../../components/ReviewBadge';
 const thermostatImg = '/assets/images/thermostat.webp';
 
 const serviceFaqs = [
@@ -86,6 +87,7 @@ const SmartThermostats = () => {
                 />
               </div>
             </div>
+            <ReviewBadge />
           </div>
         </section>
 
