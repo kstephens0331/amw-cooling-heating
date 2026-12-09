@@ -2,9 +2,15 @@
 const { test, expect } = require('@playwright/test');
 
 // Lead paths that ad visitors use: the phone call bar, the review badge on landing
-// pages, and the contact form. Formspree is never actually called here.
+// pages, and the contact form. Formspree and Google Ads are never actually called
+// here: their requests are answered locally so no test ever records a real lead.
 
 const isPhone = (page) => (page.viewportSize()?.width ?? 1280) < 768;
+const ADS_ENDPOINTS = /(googleadservices\.com|doubleclick\.net|google\.com\/(pagead|ccm|rmkt))/;
+
+test.beforeEach(async ({ page }) => {
+  await page.route(ADS_ENDPOINTS, (route) => route.fulfill({ status: 204, body: '' }));
+});
 
 test.describe('Call bar', () => {
   test('phones get the pinned call bar, larger screens the floating button', async ({ page }) => {
@@ -114,5 +120,43 @@ test.describe('Google tag timing', () => {
     await page.goto('/?gclid=TEST_CLICK_ID', { waitUntil: 'domcontentloaded' });
     await tagRequest;
     expect(Date.now() - started).toBeLessThan(2500);
+  });
+});
+
+test.describe('Google Ads conversions', () => {
+  // Conversion requests are captured and answered locally: nothing reaches Google.
+  test('ad visitor phone tap and contact form each send their conversion', async ({ page }) => {
+    const hits = [];
+    const blocked = [];
+    page.on('console', (m) => {
+      if (/Content Security Policy|Refused to/i.test(m.text()) && /google|doubleclick|formspree/i.test(m.text())) blocked.push(m.text());
+    });
+    await page.route(/(googleadservices\.com|doubleclick\.net|google\.com\/(pagead|ccm|rmkt))/, (route) => {
+      hits.push(route.request().url());
+      return route.fulfill({ status: 204, body: '' });
+    });
+    await page.route('https://formspree.io/**', (route) =>
+      route.fulfill({ status: 200, contentType: 'application/json', body: '{"ok":true}' })
+    );
+
+    await page.goto('/contact?gclid=TEST_CLICK_ID');
+    await expect.poll(() => page.evaluate(() => document.cookie.includes('_gcl_aw')), { timeout: 10000 }).toBe(true);
+
+    // Phone tap (default action blocked so the test browser doesn't try to dial).
+    await page.evaluate(() => {
+      const a = document.querySelector('main a[href^="tel:"]');
+      a.addEventListener('click', (e) => e.preventDefault(), { once: true });
+      a.click();
+    });
+    await expect.poll(() => hits.some((u) => u.includes('MuzMCOTk_cgdENfbpKlD')), { timeout: 10000 }).toBe(true);
+
+    await page.fill('#contact-name', 'Test Person');
+    await page.fill('#contact-email', 'test@example.com');
+    await page.fill('#contact-message', 'Playwright test, not a real request.');
+    await page.getByRole('button', { name: 'Send Message' }).click();
+    await expect(page.getByTestId('contact-form-sent')).toBeVisible();
+    await expect.poll(() => hits.some((u) => u.includes('SHwNCOHk_cgdENfbpKlD')), { timeout: 10000 }).toBe(true);
+
+    expect(blocked).toEqual([]);
   });
 });

@@ -11,10 +11,11 @@ export const pageview = (url) => {
   }
 };
 
-// Track a custom event
+// Track a custom event (GA4 only). send_to keeps it from also going to Google
+// Ads, which would turn it into a remarketing hit; Ads only gets conversions.
 export const event = (action, params = {}) => {
   if (window.gtag) {
-    window.gtag('event', action, params);
+    window.gtag('event', action, { send_to: 'G-PHMH5V5651', ...params });
   } else {
     logger.debug('event', action, params);
   }
@@ -33,10 +34,10 @@ export const trackPhoneClick = (linkLocation) => {
 // value empty and that conversion simply is not sent.
 //   lead:  contact form sent, or an online booking confirmed
 //   phone: a tap on any tel: link (counted once per ad click in Google Ads)
-export const ADS_TAG_ID = '';
+export const ADS_TAG_ID = 'AW-18071760343';
 const ADS_CONVERSION_LABELS = {
-  lead: '',
-  phone: '',
+  lead: 'SHwNCOHk_cgdENfbpKlD', // "Website lead (form or booking)"
+  phone: 'MuzMCOTk_cgdENfbpKlD', // "Website phone tap"
 };
 
 export const trackAdsConversion = (kind) => {
@@ -64,6 +65,9 @@ export const initGA = () => {
   // Google Ads: measurement only (no remarketing). Unlike GA4 this sets the
   // _gcl_aw cookie, which is how a later call or form is tied to the ad click.
   if (ADS_TAG_ID) {
-    window.gtag('config', ADS_TAG_ID, { allow_ad_personalization_signals: false });
+    window.gtag('config', ADS_TAG_ID, {
+      allow_ad_personalization_signals: false,
+      send_page_view: false,
+    });
   }
 };
