@@ -4,7 +4,7 @@
   "profileUrl": "https://www.google.com/maps?cid=14977632959753518383&hl=en",
   "averageRating": 5,
   "totalReviews": 89,
-  "scrapedAt": "2026-12-08T14:01:05.851Z",
+  "scrapedAt": "2026-12-11T14:00:54.547Z",
   "note": "Live aggregate and reviews pulled directly from AMW's Google Maps listing via scripts/scrape-google-reviews.js. Reviews are verbatim from Google (author names and text unchanged); reviews where the customer left only a star rating with no written text are omitted here. Re-run the scraper to refresh.",
   "reviews": [
     {
@@ -22,7 +22,7 @@
     {
       "name": "Jacek Migut",
       "rating": 5,
-      "date": "a week ago",
+      "date": "2 weeks ago",
       "text": "Josh was prompt and precise. The seasonal maintenance program cost is well worth it considering the time and attention that AMW Cooling & Heating is providing. You are in good hands with this company. Jack"
     },
     {
