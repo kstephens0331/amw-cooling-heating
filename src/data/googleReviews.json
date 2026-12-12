@@ -4,15 +4,9 @@
   "profileUrl": "https://www.google.com/maps?cid=14977632959753518383&hl=en",
   "averageRating": 5,
   "totalReviews": 89,
-  "scrapedAt": "2026-12-11T14:00:54.547Z",
+  "scrapedAt": "2026-12-12T14:00:58.472Z",
   "note": "Live aggregate and reviews pulled directly from AMW's Google Maps listing via scripts/scrape-google-reviews.js. Reviews are verbatim from Google (author names and text unchanged); reviews where the customer left only a star rating with no written text are omitted here. Re-run the scraper to refresh.",
   "reviews": [
-    {
-      "name": "James Kent",
-      "rating": 5,
-      "date": "6 months ago",
-      "text": "I’ve been using this company for my AC maintenance and I can’t recommend them highly enough. From the first visit, it was clear I was dealing with someone genuinely honest — no upselling, no inventing problems that don’t exist, just …"
-    },
     {
       "name": "K Mills",
       "rating": 5,
@@ -28,8 +22,14 @@
     {
       "name": "Roger FONTAINE",
       "rating": 5,
-      "date": "a week ago",
+      "date": "2 weeks ago",
       "text": "Bought 3 systems and they were installed in one day. Service and workmanship was above and beyond our expectations."
+    },
+    {
+      "name": "James Kent",
+      "rating": 5,
+      "date": "6 months ago",
+      "text": "I’ve been using this company for my AC maintenance and I can’t recommend them highly enough. From the first visit, it was clear I was dealing with someone genuinely honest — no upselling, no inventing problems that don’t exist, just …"
     },
     {
       "name": "Laura Carrillo",
