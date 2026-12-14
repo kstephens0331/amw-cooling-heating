@@ -4,15 +4,9 @@
   "profileUrl": "https://www.google.com/maps?cid=14977632959753518383&hl=en",
   "averageRating": 5,
   "totalReviews": 89,
-  "scrapedAt": "2026-12-13T14:00:59.121Z",
+  "scrapedAt": "2026-12-14T14:00:54.546Z",
   "note": "Live aggregate and reviews pulled directly from AMW's Google Maps listing via scripts/scrape-google-reviews.js. Reviews are verbatim from Google (author names and text unchanged); reviews where the customer left only a star rating with no written text are omitted here. Re-run the scraper to refresh.",
   "reviews": [
-    {
-      "name": "K Mills",
-      "rating": 5,
-      "date": "2 months ago",
-      "text": "Awesome company, awesome service. I was having issues with my dryer and knew it was airflow but the vents were not reachable by me. They kept me informed, showed up and did a great job. They educated me on what was going on and fixed it! Reasonable prices and I will use them going forward for all my HVAC needs."
-    },
     {
       "name": "Jacek Migut",
       "rating": 5,
@@ -30,6 +24,12 @@
       "rating": 5,
       "date": "6 months ago",
       "text": "I’ve been using this company for my AC maintenance and I can’t recommend them highly enough. From the first visit, it was clear I was dealing with someone genuinely honest — no upselling, no inventing problems that don’t exist, just …"
+    },
+    {
+      "name": "K Mills",
+      "rating": 5,
+      "date": "2 months ago",
+      "text": "Awesome company, awesome service. I was having issues with my dryer and knew it was airflow but the vents were not reachable by me. They kept me informed, showed up and did a great job. They educated me on what was going on and fixed it! Reasonable prices and I will use them going forward for all my HVAC needs."
     },
     {
       "name": "Laura Carrillo",
