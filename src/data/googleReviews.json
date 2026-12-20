@@ -4,15 +4,9 @@
   "profileUrl": "https://www.google.com/maps?cid=14977632959753518383&hl=en",
   "averageRating": 5,
   "totalReviews": 89,
-  "scrapedAt": "2026-12-19T14:00:57.882Z",
+  "scrapedAt": "2026-12-20T14:00:58.832Z",
   "note": "Live aggregate and reviews pulled directly from AMW's Google Maps listing via scripts/scrape-google-reviews.js. Reviews are verbatim from Google (author names and text unchanged); reviews where the customer left only a star rating with no written text are omitted here. Re-run the scraper to refresh.",
   "reviews": [
-    {
-      "name": "Roger FONTAINE",
-      "rating": 5,
-      "date": "3 weeks ago",
-      "text": "Bought 3 systems and they were installed in one day. Service and workmanship was above and beyond our expectations."
-    },
     {
       "name": "James Kent",
       "rating": 5,
@@ -22,7 +16,7 @@
     {
       "name": "K Mills",
       "rating": 5,
-      "date": "2 months ago",
+      "date": "3 months ago",
       "text": "Awesome company, awesome service. I was having issues with my dryer and knew it was airflow but the vents were not reachable by me. They kept me informed, showed up and did a great job. They educated me on what was going on and fixed it! Reasonable prices and I will use them going forward for all my HVAC needs."
     },
     {
@@ -36,6 +30,12 @@
       "rating": 5,
       "date": "4 months ago",
       "text": "Josh was amazing! I had an emergency with my A/C and he came right out. He was extremely professional and knowledgeable. I highly recommend AMW Cooling and Heating! I will definitely be signing up for the maintenance program. Love that this is a Veteran owned company. Thank you Josh!!"
+    },
+    {
+      "name": "Roger FONTAINE",
+      "rating": 5,
+      "date": "3 weeks ago",
+      "text": "Bought 3 systems and they were installed in one day. Service and workmanship was above and beyond our expectations."
     }
   ]
 }
